@@ -12,6 +12,7 @@ def input_int(pesan: str) -> int:
     while True:
         try:
             return int(input(pesan))
+        
         except ValueError:
             print("Input harus berupa angka.")
 

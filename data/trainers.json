@@ -14,5 +14,13 @@
         "alamat": "Jakarta",
         "spesialisasi": "Yoga dan Mobility",
         "tarif_per_sesi": 65000
+    },
+    {
+        "person_id": "T003",
+        "nama": "Annisa Zahra",
+        "telepon": "089602969554",
+        "alamat": "Kp Binong",
+        "spesialisasi": "Yoga",
+        "tarif_per_sesi": 90000
     }
 ]
