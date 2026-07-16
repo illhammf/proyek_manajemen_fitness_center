@@ -1,0 +1,12 @@
+LAPORAN SISTEM MANAJEMEN FITNESS CENTER
+========================================
+Total member      : 2
+Total trainer     : 2
+Total paket       : 2
+Total jadwal      : 2
+Total pembayaran  : 2
+Pendapatan        : Rp700,000
+
+DAFTAR JADWAL
+- J001 | 2026-07-20 17:00 | Member: Raka Pratama | Trainer: Andi Saputra | Paket: Premium Coaching | Status: Terjadwal
+- J002 | 2026-07-21 08:00 | Member: Sinta Lestari | Trainer: Maya Fitri | Paket: Basic Monthly | Status: Terjadwal

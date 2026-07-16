@@ -1,0 +1,20 @@
+[
+    {
+        "jadwal_id": "J001",
+        "member_id": "M001",
+        "trainer_id": "T001",
+        "paket_id": "P002",
+        "tanggal": "2026-07-20",
+        "jam": "17:00",
+        "status": "Terjadwal"
+    },
+    {
+        "jadwal_id": "J002",
+        "member_id": "M002",
+        "trainer_id": "T002",
+        "paket_id": "P001",
+        "tanggal": "2026-07-21",
+        "jam": "08:00",
+        "status": "Terjadwal"
+    }
+]

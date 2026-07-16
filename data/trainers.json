@@ -1,0 +1,18 @@
+[
+    {
+        "person_id": "T001",
+        "nama": "Andi Saputra",
+        "telepon": "081234560010",
+        "alamat": "Tangerang",
+        "spesialisasi": "Strength Training",
+        "tarif_per_sesi": 75000
+    },
+    {
+        "person_id": "T002",
+        "nama": "Maya Fitri",
+        "telepon": "081234560011",
+        "alamat": "Jakarta",
+        "spesialisasi": "Yoga dan Mobility",
+        "tarif_per_sesi": 65000
+    }
+]

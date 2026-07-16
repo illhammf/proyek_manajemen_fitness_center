@@ -1,0 +1,26 @@
+[
+    {
+        "person_id": "M001",
+        "nama": "Raka Pratama",
+        "telepon": "081234560001",
+        "alamat": "Tangerang",
+        "tanggal_daftar": "2026-07-01",
+        "status": "Aktif"
+    },
+    {
+        "person_id": "M002",
+        "nama": "Sinta Lestari",
+        "telepon": "081234560002",
+        "alamat": "Jakarta",
+        "tanggal_daftar": "2026-07-03",
+        "status": "Aktif"
+    },
+    {
+        "person_id": "M003",
+        "nama": "Ilham Firmansyah",
+        "telepon": "0895336900466",
+        "alamat": "Kp Kadu Jaya",
+        "tanggal_daftar": "2006-01-10",
+        "status": "Aktif"
+    }
+]

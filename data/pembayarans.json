@@ -1,0 +1,20 @@
+[
+    {
+        "pembayaran_id": "B001",
+        "member_id": "M001",
+        "paket_id": "P002",
+        "tanggal_bayar": "2026-07-01",
+        "metode": "Transfer",
+        "jumlah_bayar": 450000,
+        "status": "Lunas"
+    },
+    {
+        "pembayaran_id": "B002",
+        "member_id": "M002",
+        "paket_id": "P001",
+        "tanggal_bayar": "2026-07-03",
+        "metode": "Tunai",
+        "jumlah_bayar": 250000,
+        "status": "Lunas"
+    }
+]

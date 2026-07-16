@@ -1,0 +1,23 @@
+[
+    {
+        "paket_id": "P001",
+        "nama_paket": "Basic Monthly",
+        "durasi_hari": 30,
+        "harga": 250000,
+        "fasilitas": [
+            "Gym area",
+            "Locker"
+        ]
+    },
+    {
+        "paket_id": "P002",
+        "nama_paket": "Premium Coaching",
+        "durasi_hari": 30,
+        "harga": 450000,
+        "fasilitas": [
+            "Gym area",
+            "Locker",
+            "Trainer 4 sesi"
+        ]
+    }
+]
